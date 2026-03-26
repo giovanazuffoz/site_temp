@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    text-align: center;
+    margin: 0;
+    background-color: rgb(226, 226, 226);
+    color: #000000;
+    font-family: "Saira", sans-serif;
+    text-align: justify;
+    
+    
+    
+}
+header{
+    background-color: rgb(147, 178, 224);
+    font-size: 1.2rem;
+    padding: 6px;
+    text-align: center;
+    margin-bottom: 8px;
+}
+a{
+    color: rgb(0, 0, 0);
+    text-decoration:none;
+    font-family: "Saira", sans-serif;
+    padding: 6px;
+}
+video{
+    width: 200px;
+    border-radius: 15px;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+img{
+    width: 200px;
+    border-radius: 15px;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+.lado img{
+    width: 320px;
+    border-radius: 15px;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+h1,h2,h3,h4{
+    margin-left: 14px; 
+    margin-right: 8px;
+}
+.titulo h1{
+    text-align: center;
+    margin-left: 0px; 
+    margin-right: 8px;
+    margin-top: 10px;
+}
+p{
+    margin-left: 8px;
+    margin-right: 8px;
+    text-indent: 20px;
+}
+section{
+    background-color: rgb(183, 187, 186);
+    border-radius: 10px;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+.tpc{
+    
+    background-color: rgb(213, 220, 221);
+    border-radius: 10px;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+.topicos a{
+    font-size: 1.2rem;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 4px;
+    margin-left: 10px;
+    
+}
+.t{
+    font-family: 'Courier New', Courier, monospace;
+
+}
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+  
+    display: none;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .overlay:target {
+    display: flex;
+  }
+  
+  .conteudo {
+    background: rgb(138, 132, 132);
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 600px;
+    max-height: 80%;
+    overflow-y: auto;
+  }
+  
+  .conteudo img,
+  .conteudo video {
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 8px;
+  }
+  
+  .fechar {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 30px;
+    text-decoration: none;
+  }
+  .btn{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.1rem;
+    margin: 10px;
+    background-color: rgb(171, 178, 180);
+    border-radius: 8px;
+  }
+  .esp{
+    text-indent: 0px;
+    margin-left: 12px;
+    margin: 10px;
+  }

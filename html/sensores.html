@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Sensores</title>
+</head>
+<body>
+    <header>
+        <nav>
+        <a href="../index.html">INÍCIO</a>
+        <a href="../html/sensores.html">SENSORES</a>
+        <a href="../html/arduino.html">ARDUINO</a>
+        <a href="../html/clp.html">CLP</a>
+        </nav>
+    </header>
+    <main>
+        <section class="tpc">
+            <div class="topicos">
+             <h2 class="t">
+            Tópicos:
+            </h2>
+            <a href="#correto">- Como escolher seu sensor</a><br>
+            <a href="#medida">- Medida</a><br>
+            <a href="#termopares">- Termopares</a><br>
+            <a href="#ntc">- NTCs</a><br>
+            <a href="#rtd">- RTDs</a><br>
+            <a href="#ldr">- LDR</a><br>
+            <a href="#ultra">- Ultrassônico</a><br>
+            <a href="#cor">- Sensor de cor</a><br>
+            <a href="#vibracao">- Sensor de vibração</a><br>
+            <a href="#rele">- Atuador Relé</a><br>
+            
+        </div>
+    </section><br>
+    <section>
+        <h2 id="correto">Como escolher o sensor de temperatura correto?</h2>
+        <p>Para escolher o sensor de temperatura correto, vários requisitos devem ser levado em conta:</p>
+        <p>- Faixa de Temperatura;</p>
+        <p>- Precisão e Resolução;</p>
+        <p>- Tipo de Sensor;</p>
+        <p>- Tempo de Resposta;</p>
+        <p>- Tamanho e Formato;</p>
+        <p>- Compatibilidade Elétrica;</p>
+        <p>- Custo;</p><br>
+    </section>
+        <h2 id="medida">Medida</h2>
+        <p>Tirar uma medida, é o mesmo que comparar uma grandeza com um padrão. A precisão de uma medida indica o que quanto repetidas medidas estão próximas uma das outras, já a exatidão indica o quanto a medida está próxima do valor real.</p><br>
+
+        <h2 id="termopares">Termopares</h2>
+        <p>Termopares são sensores de temperatura simples e de baixo custo, sendo muito utilizados nos  processo de medição de temperatura. Um termopar é constituído de dois metais distintos que unidos por sua extremidade formam um circuito fechado. O termopar desta maneira gera uma Força Eletro-Motriz (FEM), que quando conectada a um Instrumento de Leitura consegue ler a temperatura do processo destes Termopares.</p><br>
+
+        <h3>Termopar Tipo B</h3>
+        <p>Eles são mais estáveis, mas devido a sua baixa sensibilidade, costumam ser utilizados apenas para medir temperaturas acima dos 300°C, até os 1800°C.</p><br>
+        <p>Não deve ser usado em atmosferas redutoras ou que contenham vapores, tanto metálicos quanto não metálicos. Requer a utilização de isoladores e tubos de proteção cerâmicos de alta alumina.</p><br>
+
+        <h3>Termopar Tipo E</h3>
+        <p>Pode ser utilizado em atmosferas oxidantes, inertes ou vácuo. Contudo, não é indicado para atmosferas alternadamente oxidantes e redutoras.</p><br>
+        <p>Comparando com outros termopares mais utilizados, possui maior potência termoelétrica, sendo bastante vantajoso para quem deseja detectar pequenas variações de temperatura.</p><br>
+
+        <h3>Termopar Tipo J</h3>
+        <p>Pode ser utilizado em atmosferas redutoras, neutras ou oxidantes. Contudo, não é recomendado em atmosferas com alto teor de umidade e também em baixas temperaturas, pois o termoelemento JP pode se tornar quebradiço.</p><br>
+
+        <h3>Termopar Tipo N</h3>
+        <p>A sua grande estabilidade e resistência à oxidação a altas temperaturas o torna mais adequado para medições a temperaturas elevadas, sem recorrer aos termopares que incorporam platina na sua constituição.
+        </p><br>
+
+        <h3>Termopar Tipo S</h3>
+        <p>Pode ser utilizado em atmosferas inertes ou oxidantes. Ele apresenta um bom índice de estabilidade quando exposto a altas temperaturas ao longo do tempo, se destacando por ser superior à dos termopares não constituídos de platina.</p><br>
+        <p>Porém, os termoelementos desse aparelho não devem ficar expostos a atmosferas redutoras ou então com vapores metálicos.</p><br>
+
+        <h3>Termopar Tipo T</h3>
+        <p>É indicado para atmosferas inertes, oxidantes ou redutoras. Ele conta com uma boa precisão por conta de uma grande homogeneidade com que o cobre pode ser processado.</p><br>
+        <p>Nas temperaturas acima de 300° C, a oxidação do cobre se torna muito intensa, reduzindo, então, sua vida útil e provocando desvios em sua curva de resposta original.</p><br>
+
+        <h3>Termopar Tipo R</h3>
+        <p>É adequado para medição de temperaturas até aos 1600 °C, porém por ter seu custo mais elevado não é tão comum sua utilização na indústria de forma geral.
+        </p><br>
+
+        <h2>Termopar Tipo K</h2>
+        <p>O termopar K é especialmente útil quando é necessário monitorar temperaturas em ambientes de alta temperatura e condições extremas, como em indústrias químicas, petroquímicas, metalúrgicas e no setor de alimentos.</p><br>
+        <p>Ele também é eficaz para precisão em sistemas de climatização e controle de processos industriais, sendo essencial para garantir a qualidade e a segurança de operações que envolvem calor intenso.</p><br>
+
+        <img src="../img/sensor-termopar-tipo-k-sensor-termopar-de-temperatura.jpg" alt=""><br>
+        <br>
+        <p class="esp">Medição de temperatura com termopar tipo K</p>
+        <a href="#proj1" class="btn">Ver projeto</a><br>
+
+        <div id="proj1" class="overlay">
+        <a href="#" class="fechar">&times;</a>
+        
+        <div class="conteudo">
+        <h2>Medição em mili volts do termopar Tipo K</h2>
+        
+        <video muted controls>
+        <source src="../img/imgF.mp4" type="video/mp4">
+        </video>
+        
+        </div>
+        </div><br>
+    
+        <h2 id="ntc">NTCs</h2>
+        <p>Termistores NTC são resistores com coeficiente de temperatura negativo, o que significa que a resistência diminui com o aumento da temperatura. Eles são usados ​​principalmente como sensores de temperatura resistivos e dispositivos limitadores de corrente. O coeficiente de sensibilidade à temperatura é cerca de cinco vezes maior do que o de sensores de temperatura de silício (silistores) e cerca de dez vezes maior do que o de detectores de temperatura resistivos (RTDs). Os sensores NTC são normalmente usados ​​em uma faixa de −55 a +200 °C.</p><br>
+        <p>A não linearidade da relação entre resistência e temperatura exibida pelos resistores NTC representava um grande desafio ao usar circuitos analógicos para medir a temperatura com precisão. No entanto, o rápido desenvolvimento de circuitos digitais resolveu esse problema, permitindo o cálculo de valores precisos por meio da interpolação de tabelas de consulta ou pela resolução de equações que aproximam uma curva NTC típica.</p><br>
+        <img src="../img/download.jpg" alt=""><br><br>
+
+        <h2 id="rtd">RTDs</h2>
+        <p>Os dispositivos de temperatura resistiva tiram proveito do fato que a resistência elétrica de um material muda à medida que sua temperatura muda. Dois tipos principais são os dispositivos metálicos (comumente chamados de RTDs) e os termistores. Como o nome indica, os RTDs dependem da mudança de resistência em um metal, com a resistência aumentando mais ou menos linearmente com a temperatura. Os termistores são baseados na mudança de resistência em um semicondutor cerâmico; a resistência cai não linearmente com o aumento da temperatura.</p><br>
+        <img src="../img/rtd-placeholder-1.jpg" alt=""><br><br>
+
+        
+        
+        <h2 id="ldr">Sensor LDR</h2>
+        <p>O sensor LDR (Light Dependent Resistor) é um componente eletrônico que varia sua resistência de acordo com a intensidade da luz que incide sobre ele.</p><br>
+        <p>Quando há muita luz, a resistência do LDR diminui. Já quando há pouca luz ou escuridão, a resistência aumenta. Essa variação pode ser usada em circuitos para detectar a quantidade de luz no ambiente.</p><br>
+        <img src="../img/WhatsApp Image 2026-03-12 at 15.45.37.jpeg" alt=""><br><br>
+        
+        <h2 id="ultra">Sensor ultrassônico</h2>
+        <p>Um sensor ultrassônico é um dispositivo que usa ondas ultrassônicas para detectar objetos ou medir distâncias. Na tecnologia de automação industrial, os sensores ultrassônicos são usados principalmente para o controle preciso dos processos de produção.</p><br>
+        <p>Os sensores ultrassônicos medem distâncias dentro de uma faixa de medição definida sem contato e de forma confiável, independentemente das propriedades do objeto e das condições ambientais, como poeira. Para fazer isso, um sensor ultrassônico emite ondas sonoras de alta frequência e mede o tempo que leva para essas ondas serem refletidas por um objeto e retornarem ao sensor (princípio time-of-flight). A distância entre o sensor e o objeto é então calculada a partir do tempo medido usando a velocidade de propagação do som. Dessa forma, os sensores ultrassônicos podem detectar com precisão a presença e a posição dos objetos.</p><br>
+        
+        <img src="../img/ultra.jpeg" alt=""><br><br>
+        
+        <p class="esp">Projeto com sensor ultrassônico</p>
+        <a href="#proj2" class="btn">Ver projeto</a><br>
+
+        <div id="proj2" class="overlay">
+        <a href="#" class="fechar">&times;</a>
+        
+        <div class="conteudo">
+        
+            <img src="../img/img1.png">
+        <video muted controls>
+        <source src="../img/video1.mp4" type="video/mp4">
+        </video>
+        
+        </div>
+        </div><br>
+        
+        <h2 id="cor">Sensor de cor</h2>
+        <p>Um sensor de cor é um dispositivo eletrônico que consegue identificar cores de objetos ou superfícies. Ele funciona emitindo luz sobre o objeto e medindo a quantidade de luz refletida nas cores vermelho, verde e azul (RGB). Com esses valores, o sensor consegue determinar qual é a cor detectada.</p><br>
+        <p></p><br>
+        <img src="../img/WhatsApp Image 2026-03-20 at 14.04.36.jpeg" alt=""><br><br>
+        
+        <h2 id="vibracao">Sensor de vibração</h2>
+        <p>Um sensor de vibração é um dispositivo usado para detectar movimentos, choques ou vibrações em um objeto ou superfície. Quando ocorre uma vibração, o sensor gera um sinal elétrico que pode ser lido por um circuito eletrônico ou microcontrolador.</p><br>
+        <p>Um exemplo comum é o SW-420 vibration sensor module, que detecta vibrações e envia um sinal digital ou analógico indicando que houve movimento. Ele é muito usado em projetos com Arduino para acionar alarmes ou registrar impactos.</p><br>
+        <img src="../img/WhatsApp Image 2026-03-12 at 15.35.51.jpeg" alt=""><br>
+        <br>
+
+        <h2 id="rele">Atuador relé</h2>
+        <p>O relé é um atuador eletromecânico usado para ligar ou desligar circuitos elétricos por meio de um sinal de controle. Ele funciona como um interruptor controlado eletricamente, permitindo que um circuito de baixa potência controle outro circuito de maior potência.</p><br>
+        <p>O relé possui uma bobina interna. Quando uma corrente elétrica passa por essa bobina, ela gera um campo magnético que movimenta um contato metálico dentro do dispositivo. Esse movimento faz com que o circuito seja aberto ou fechado, ligando ou desligando o equipamento conectado.</p><br>
+        <img src="../img/WhatsApp Image 2026-03-12 at 15.46.35.jpeg" alt=""><br>
+        <br>
+
+    </main>
+    <footer>
+        By gi &trade; &copy;
+    </footer>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>CLP</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">INÍCIO</a>
+            <a href="../html/sensores.html">SENSORES</a>
+            <a href="../html/arduino.html">ARDUINO</a>
+            <a href="../html/clp.html">CLP</a>
+        </nav>
+    </header>
+    <main>
+        <section class="tpc">
+            <div class="topicos">
+             <h2 class="t">
+            Tópicos:
+            </h2>
+            <a href="#clp">- CLP</a><br>
+            <a href="#digitalCl">- Entrada digital</a><br>
+            <a href="#analogicoCl">- Entrada analógica</a><br>
+            <a href="#saida">- Saída analógica</a><br>
+            
+            </div>
+            </section><br>
+
+        <h2 id="clp">CLP</h2>
+        <p>Um CLP, ou Controlador Lógico Programável, é um dispositivo eletrônico empregado na automação industrial para gerenciar máquinas e processos de maneira automática. Ele opera ao receber sinais de entrada, como sensores e botões, processando essas informações conforme um programa previamente estabelecido e, posteriormente, ativando dispositivos de saída, como motores, válvulas e relés.</p><br>
+        <p>Um exemplo de CLP compacto amplamente usado é o modelo CPU 1214C DC/DC/DC, da série S7-1200 da Siemens. A sigla DC/DC/DC significa que sua alimentação é fornecida em corrente contínua de 24V, suas entradas também funcionam em corrente contínua e suas saídas são transistorizadas, igualmente em corrente contínua. Esse tipo de CLP já vem com entradas e saídas digitais integradas e, em algumas situações, pode lidar também com sinais analógicos.</p><br>
+        <img src="../img/download (1).jpg" alt=""><br><br>
+
+        <h3 id="digitalCl">Entrada digital</h3>
+        <p>Uma entrada digital no CLP é um tipo de entrada que admite apenas dois estados: ativo ou inativo, representados por 1 ou 0. Ela é empregada para captar sinais básicos de dispositivos de campo, como botões, sensores e chaves, sinalizando apenas se estão ativados ou não.</p><br>
+        <p>Na prática, quando um aparelho envia um sinal elétrico ao CLP, como 24V em sistemas de corrente contínua, a entrada digital considera esse sinal como “ativado” (1). Quando não há sinal, ela considera como "desligado" (0). Esse tipo de entrada é amplamente empregado em sistemas automatizados para acompanhar condições elementares, como a detecção de um objeto, a ativação de um botão ou a conclusão do percurso de um mecanismo.</p><br>
+
+        <h3 id="analogicoCl">Entrada analógica</h3>
+        <p>Uma entrada analógica no CLP é um tipo de entrada que pode ler valores contínuos, ou seja, não se restringe apenas aos estados de ligado ou desligado, mas abrange uma faixa de valores. Ela é empregada na medição de grandezas físicas que mudam de forma gradual, como temperatura, pressão, nível e luminosidade.</p><br>
+        <p>Valores como esses são transmitidos ao CLP por meio de sinais elétricos variáveis, normalmente em intervalos como 0 a 10 volts ou 4 a 20 miliampères. Por meio de um conversor analógico-digital, o CLP transforma esses sinais em valores numéricos internos, o que possibilita ao sistema interpretar e manipular essas informações com precisão.</p><br>
+        <p>Assim, enquanto a entrada digital indica apenas se algo está ativo ou não, a entrada analógica permite saber a intensidade ou o valor exato de uma determinada variável.</p><br>
+
+        <h3 id="saida">Saída analogica</h3>
+        <p>Uma saída analógica no CLP é um tipo de saída que possibilita o envio de sinais contínuos para o controle proporcional de dispositivos, em vez de apenas ligado ou desligado. Ela é empregada quando é preciso regular a intensidade de um processo, como a velocidade de um motor, a abertura de uma válvula ou a temperatura de um sistema.</p><br>
+        <p>Esse tipo de saída transmite sinais elétricos variáveis, normalmente nas faixas de 0 a 10 volts ou 4 a 20 miliampères, que o equipamento conectado interpreta. Por exemplo, um inversor de frequência pode receber um sinal variando de 0 a 10V para regular a velocidade de um motor, sendo 0V a velocidade mínima e 10V a velocidade máxima.</p><br>
+    </main>
+    <footer>
+        By gi &trade; &copy;
+    </footer>
+</body>
+</html>

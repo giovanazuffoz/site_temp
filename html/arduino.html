@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Arduino</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">INÍCIO</a>
+            <a href="../html/sensores.html">SENSORES</a>
+            <a href="../html/arduino.html">ARDUINO</a>
+            <a href="../html/clp.html">CLP</a>
+        </nav>
+    </header>
+    <main>
+        <section class="tpc">
+            <div class="topicos">
+             <h2 class="t">
+            Tópicos:
+            </h2>
+            <a href="#arduino">- Arduino</a><br>
+            <a href="#digitalAr">- Entrada digital</a><br>
+            <a href="#analogicoAr">- Entrada analógica</a><br>
+            <a href="#pwm">- PWM</a><br>
+            <a href="#dimerizacao">- Dimerização</a><br>
+            <a href="#multimetro">- Multimetro</a><br>
+            <a href="#medidacontinuidade">- Medida de continuidade</a><br>
+            <a href="#ponte">- Ponte de Wheatstone</a><br>
+    
+            
+            </div>
+            </section><br>
+        <h2 id="arduino">Arduíno</h2>
+        <p>O Arduino é uma plataforma de prototipagem eletrônica de código aberto, que ajuda a simplificar o desenvolvimento de projetos interativos para pessoas sem tanto conhecimento em eletrônica.</p><br>
+        <p> Ele contém uma placa microcontroladora equipada com um microcontrolador, pinos para a conexão de sensores, motores e outros componentes. Contém o software Arduino IDE para a escrita de códigos em uma versão simplificada da linguagem C++. Ao conectar os componentes aos pinos, escrever o programa e carregar via USB, o Arduino executa o código repetidamente, lendo entradas e controlando saídas.</p><br>
+        <img src="../img/arduino.jpeg" alt=""><br><br>
+
+        <h3 id="digitalAr">Entrada digital</h3>
+        <p>Uma entrada digital é quando o sistema recebe informações em 0 ou 1, chamado de sistema binário.</p><br>
+        <p>Fisicamente, uma entrada digital é um pino ou conector em um circuito integrado. Ele conecta o externo ao processador interno. O pino detecta sinais elétricos vindos de sensores, interruptores ou outros dispositivos.</p><br>
+        <p>Os materiais geralmente utilizados são os transistores e resistores para estabilizar o sinal, evitando ruídos.</p><br>
+        <p>Os estados binários são definidos por níveis de tensão elétrica, em volts. Sendo que baixo (0) é tensão próxima a 0V , e alto (1) é tensão em um nível definido, próximo de 5V. Por exemplo em um sistema de 5V, qualquer tensão acima de cerca de 2.5V pode ser lida como 1, e abaixo como 0. Isso cria uma "zona morta" para tolerar variações, evitando erros.Sensores analógicos, como os potenciômetros, podem ser transformados em digitais por meio do ADC (Conversor Analógico-Digital).</p><br>
+        <p></p><br>
+        
+
+        <h3 id="analogicoAr">Entrada analógica</h3>
+        <p>Mesmo que uma entrada analógica trabalhe com valores contínuos, ela é convertida em representação binária por meio de um Conversor Analógico-Digital (ADC). O ADC mostra a tensão e a converte em um número binário, como 10 bits (0 a 1023), representando níveis.
+        Por exemplo, uma tensão de 2.5V em um ADC de 5V poderia virar 512 em binário. Isso simplifica a utilização em software, pois permite comparar ou realizar cálculos com esses valores discretos, mesmo sendo originados de um sistema analógico.
+        </p><br>
+        <p>Trata-se de um pino dedicado em um circuito integrado, projetado para receber sinais variáveis provenientes de sensores externos. Opera ao conectar um sensor, como um termistor ou LDR, ao pino que avalia a corrente ou tensão variável.</p><br>
+        <p>As entradas analógicas operam em intervalos contínuos de tensão, tipicamente de 0V a uma referência máxima. Como por exemplo, um sensor de luz pode apresentar uma variação de 0V a 5V, e o ADC realiza esse mapeamento de maneira linear. As margens de tolerância evitam sobrecargas, e a resolução (bits do ADC) determina a precisão, onde mais bits oferecem mais detalhes, mas também demandam mais energia.</p><br>
+
+        <h3 id="pwm">PWM do Arduino</h3>
+        <p>PWM ou Pulse Width Modulation, é uma técnica utilizada por sistemas digitais para variação do valor médio de uma forma de onda periódica. A técnica consiste em manter a frequência de uma onda quadrada fixa e variar o tempo que o sinal fica em nível lógico alto. Esse tempo é chamado de ciclo ativo da forma de onda.</p><br>
+        <p>A placa Arduino Uno possui 6 pinos para saída PWM, que são indicados pelo carácter ‘~’. É utilizado para simular uma saída analógica utilizando pinos digitais, pois o  Arduino não gera uma tensão realmente contínua, mas sim liga e desliga o pino muito rapidamente. Ao variar o tempo em que o sinal permanece ligado em relação ao tempo desligado, é possível controlar a potência média enviada ao componente.</p><br>
+        <p>Com isso é necessário programar o arduino para que funcione como “saída analógica” colocando um valor que pode variar de 0 a 255, onde 0 representa o pino totalmente desligado e 255 representa o pino totalmente ligado.</p><br>
+
+        <h2 id="dimerizacao">Dimerização</h2>
+        <p>A dimerização é o processo de controle da intensidade da luz de uma lâmpada. Isso significa ajustar o brilho, podendo deixar a luz mais fraca ou mais forte conforme a necessidade</p><br>
+
+        <p class="esp">Dimerização com LED</p>
+        <a href="#proj3" class="btn">Ver projeto</a><br>
+
+        <div id="proj3" class="overlay">
+        <a href="#" class="fechar">&times;</a>
+        
+        <div class="conteudo">
+        <h2>Dimerização com o LED a partir de comandos enviados por botão do tipo “push button"</h2>
+        
+        <div class="lado">
+            <img src="../img/img2.png" alt=""><br>            
+        </div>
+        <img src="../img/img3.jpeg" alt=""><br>
+        <video muted src="../img/video2.mp4" type="video/mp4" controls></video>
+        <br>
+        
+        
+        </div>
+        </div><br>
+
+        <h2 id="multimetro">Multimetro</h2>
+        <p>O multímetro é um dispositivo elétrico que combina as funções de amperímetro, que mede corrente elétrica , ohmímetro, que mede a resistência elétrica e voltímetro , que mede a tensão elétrica. É normalmente utilizado por engenheiros, eletricistas, físicos e outros profissionais da área. Um multímetro é usado principalmente para medir tensão em volts, corrente (Amperes) e resistência (Ohms)</p><br>
+        <img src="../img/multimetro.jpeg" alt=""><br>
+<br>
+
+        <h3 id="medidacontinuidade">Medida de continuidade</h3>
+        <p>Medida de continuidade é um teste usado para verificar se existe ligação elétrica entre dois pontos de um circuito. Ela mostra se a corrente elétrica consegue passar pelo caminho, indicando que o circuito está fechado. Esse teste normalmente é feito com um multímetro, que emite um som ou mostra baixa resistência quando há continuidade.</p><br>
+
+        <h2 id="ponte">Ponte de Wheatstone</h2>
+        <p>A ponte de Wheatstone é um circuito formado por quatro resistores ligados em série e paralelo, conectados por um galvanômetro. Pode ser usada para determinar uma resistência elétrica desconhecida sendo necessário que a ponte de Wheatstone esteja em equilíbrio, onde a corrente no galvanômetro é nula. Se a ponte de Wheatstone estiver em equilíbrio, então podemos igualar o produto cruzado das resistências.</p>
+        <p>Está presente em diversos tipos de circuitos que necessitam de sensores precisos, como por exemplo os termistores.</p><br>
+        <div class="lado">
+            <img src="../img/Captura de tela 2026-03-24 160602.png" alt=""><br>
+        </div><br>
+
+    </main>
+    <footer>
+        By gi &trade; &copy;
+    </footer>
+</body>
+</html>
